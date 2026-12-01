@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ফল ও ফুল চিনি 🍎🌸</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@500;700;800&family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%;font-family:'Noto Sans Bengali','Baloo 2',system-ui,sans-serif;color:#1d3557}
+body{background:linear-gradient(#8ed1fc,#d6f5c9 60%,#7bd36b);background-attachment:fixed;transition:background 1s;overflow-x:hidden}
+body.l1{background:linear-gradient(#ffd6a5,#fdffb6 55%,#9bf6a0)}
+body.l2{background:linear-gradient(#cdb4ff,#ffc8dd 55%,#b9fbc0)}
+body.l3{background:linear-gradient(#1e3a8a,#7c3aed 45%,#34d399)}
+.bg{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.bg span{position:absolute;font-size:30px;animation:fl 8s ease-in-out infinite alternate;opacity:.85}
+@keyframes fl{to{transform:translate(30px,-25px) rotate(10deg)}}
+#app{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:10px 14px 24px}
+.card{background:rgba(255,255,255,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:2px solid rgba(255,255,255,.8);border-radius:26px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.pill{background:#fff;border-radius:20px;padding:5px 12px;font-weight:800;font-size:14px;box-shadow:0 3px 8px rgba(0,0,0,.1)}
+.ib{border:0;background:#fff;border-radius:50%;width:38px;height:38px;font-size:18px;cursor:pointer;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+.lb{border:0;background:#fff;border-radius:20px;height:38px;padding:0 12px;font-weight:800;cursor:pointer;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+.bar{height:12px;background:rgba(255,255,255,.8);border-radius:8px;overflow:hidden;margin-bottom:12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffb703,#fb8500);transition:width .5s;border-radius:8px}
+h1{text-align:center;margin:6px 0;font-size:30px;line-height:1.2}
+.sub{text-align:center;margin:0 0 14px;font-weight:700}
+.btn{display:block;width:100%;border:0;border-radius:20px;padding:15px;margin:10px 0;font:800 19px inherit;font-family:inherit;color:#fff;cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:transform .12s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.18)}
+.o{background:linear-gradient(#ffa62b,#fb7a00)}.b{background:linear-gradient(#4cc9f0,#2f7de1)}.p{background:linear-gradient(#f78fb3,#b24bf3)}.g{background:linear-gradient(#52d273,#1fa84a)}
+.pic{height:190px;display:flex;align-items:center;justify-content:center;font-size:130px;background:#fff;border-radius:22px;margin-bottom:10px;box-shadow:inset 0 0 20px rgba(0,0,0,.06);animation:sl .4s}
+.pic svg{width:150px;height:150px}
+@keyframes sl{from{opacity:0;transform:translateX(60px)}}
+.q{text-align:center;font-weight:800;font-size:20px;margin:6px 0 10px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{border:0;border-radius:18px;padding:14px 6px;font:800 18px inherit;font-family:inherit;color:#fff;background:linear-gradient(#ffa62b,#fb7a00);box-shadow:0 5px 0 rgba(0,0,0,.18);cursor:pointer;min-height:68px;transition:transform .12s}
+.opt:nth-child(even){background:linear-gradient(#4cc9f0,#2f7de1)}
+.opt small{display:block;font-weight:600;font-size:12px;opacity:.95}
+.opt:active{transform:translateY(3px)}
+.opt.ok{background:linear-gradient(#52d273,#1fa84a)!important;box-shadow:0 0 22px 6px #6bff8f;animation:pop .5s}
+.opt.no{opacity:.45}
+@keyframes pop{50%{transform:scale(1.08)}}
+.mas{display:flex;gap:10px;align-items:flex-start;margin-top:10px}
+.bee{font-size:46px;animation:dance 1s infinite alternate}
+.bee.dn{animation:dance .35s infinite alternate}
+@keyframes dance{from{transform:translateY(0) rotate(-8deg)}to{transform:translateY(-8px) rotate(8deg)}}
+.bub{background:#fff;border-radius:18px;padding:10px 14px;font-weight:700;font-size:15px;flex:1;box-shadow:0 3px 10px rgba(0,0,0,.1);line-height:1.5}
+.bub small{opacity:.7}
+.big{font-size:90px;text-align:center;animation:dance 1s infinite alternate}
+.st{display:flex;justify-content:space-between;font-weight:800;font-size:18px;padding:6px 4px}
+.cf{position:fixed;top:-30px;font-size:24px;z-index:9;pointer-events:none;animation:fall 2.4s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+.hid{display:none}
+</style></head><body>
+<div class="bg" id="bg"></div>
+<div id="app"></div>
+<script>
+// ---------- ডেটা: [type, picture, bn, en, scientific, factBn, factEn, hard] ----------
+function fl(c,n,m,o){var s='<svg viewBox="-50 -50 100 100"><g>';for(var i=0;i<n;i++)s+='<ellipse cx="0" cy="-26" rx="'+(n>8?8:13)+'" ry="'+(n>8?20:22)+'" fill="'+c+'" stroke="rgba(0,0,0,.15)" transform="rotate('+(360/n*i)+')"/>';return s+'<circle r="'+(n>8?12:11)+'" fill="'+m+'"/></g></svg>'}
+var D=[
+['f','🥭','আম','Mango','Mangifera indica','আম বাংলাদেশের জাতীয় ফল না, কিন্তু সবার প্রিয়!','Mango is called the king of fruits!',0],
+['f','🍎','আপেল','Apple','Malus domestica','আপেল গাছে বসন্তে সুন্দর ফুল ফোটে।','Apple trees bloom with flowers in spring.',0],
+['f','🍌','কলা','Banana','Musa acuminata','কলা আসলে একটি বড় বেরি জাতীয় ফল!','A banana is really a big berry!',0],
+['f','🍊','কমলা','Orange','Citrus × sinensis','কমলায় অনেক ভিটামিন সি আছে।','Oranges are full of vitamin C.',0],
+['f','🍓','স্ট্রবেরি','Strawberry','Fragaria × ananassa','স্ট্রবেরির বীজ ফলের বাইরে থাকে!','Strawberry seeds grow on the outside!',0],
+['f','🍉','তরমুজ','Watermelon','Citrullus lanatus','তরমুজের প্রায় সবটাই পানি।','Watermelon is mostly water.',1],
+['f','🍍','আনারস','Pineapple','Ananas comosus','আনারসের মাথায় সবুজ পাতার মুকুট থাকে।','A pineapple wears a crown of leaves.',1],
+['f','🍑','পীচ','Peach','Prunus persica','পীচের গায়ে নরম রোঁয়া থাকে।','Peaches have soft, fuzzy skin.',1],
+['f','🥝','কিউই','Kiwi','Actinidia deliciosa','কিউইয়ের ভেতরটা সবুজ আর ছোট কালো বীজে ভরা।','Kiwi is green inside with tiny black seeds.',1],
+['f','🥥','নারকেল','Coconut','Cocos nucifera','নারকেল গাছকে ‘জীবনবৃক্ষ’ বলা হয়।','The coconut palm is called the tree of life.',1],
+['l','🌹','গোলাপ','Rose','Rosa','গোলাপের কাঁটা আছে, তাই সাবধানে ধরতে হয়।','Roses have thorns, so hold them gently.',0],
+['l','🌻','সূর্যমুখী','Sunflower','Helianthus annuus','সূর্যমুখী সূর্যের দিকে মুখ ঘোরায়।','Sunflowers turn their faces to the sun.',0],
+['l','🌷','টিউলিপ','Tulip','Tulipa','টিউলিপ নেদারল্যান্ডসের বিখ্যাত ফুল।','Tulips are famous in the Netherlands.',0],
+['l','🌺','জবা','Hibiscus','Hibiscus rosa-sinensis','জবা ফুল লাল রঙের হয় আর দেখতে খুব সুন্দর।','Hibiscus flowers are big and bright.',0],
+['l','🪷','পদ্ম','Lotus','Nelumbo nucifera','পদ্ম কাদা পানিতে ফোটে, আর বাংলাদেশে শাপলা জাতীয় ফুল।','Lotus grows in muddy water yet looks so clean.',0],
+['l','🌸','চেরি ফুল','Cherry Blossom','Prunus serrulata','জাপানে চেরি ফুল দেখতে অনেক মানুষ যায়।','People in Japan celebrate cherry blossom time.',1],
+['l','🪻','ল্যাভেন্ডার','Lavender','Lavandula','ল্যাভেন্ডারের গন্ধ খুব মিষ্টি আর শান্ত করে।','Lavender smells sweet and calming.',1],
+['l','🌼','ডেইজি','Daisy','Bellis perennis','ডেইজি ফুলের মাঝখানটা হলুদ।','A daisy has a sunny yellow middle.',1],
+['l',fl('#ff9f1c',14,'#c75b00'),'গাঁদা','Marigold','Tagetes','গাঁদা ফুল পূজা আর মালা তৈরিতে ব্যবহার হয়।','Marigolds are used to make garlands.',1],
+['l',fl('#fff',5,'#ffd60a'),'জুঁই','Jasmine','Jasminum','জুঁই ফুলের গন্ধ রাতে বেশি ছড়ায়।','Jasmine smells strongest at night.',1]];
+var T={bn:{t:'ফল ও ফুল চিনি',s:'চলো, ছবি দেখে নাম বলি!',f:'🍎 ফল চেনা',l:'🌸 ফুল চেনা',m:'🎲 মিক্সড চ্যালেঞ্জ',q:'এটা কী?',qn:'প্রশ্ন',lv:'লেভেল',nx:'পরের প্রশ্ন ➜',ok:['দারুণ! 🎉','চমৎকার! ⭐','একদম ঠিক!'],no:'কোনো ব্যাপার না! সঠিক উত্তর: ',lu:'LEVEL UP! 🎉',lu2:'নতুন জায়গা খুলে গেছে!',go:'চলো এগোই ➜',end:'খেলা শেষ!',sc:'স্কোর',cr:'সঠিক',hi:'সর্বোচ্চ স্কোর',pa:'আবার খেলি',hm:'হোম',w:['আরও খেললে তুমি সেরা হবে! 💪','খুব ভালো! 👏','অসাধারণ! তুমি ফল-ফুল বিশেষজ্ঞ! 🌟'],wl:'হ্যালো বন্ধু! আমি মৌ 🐝'},
+en:{t:'Fruit & Flower Fun',s:'Look at the picture and guess the name!',f:'🍎 Fruits',l:'🌸 Flowers',m:'🎲 Mixed Challenge',q:'What is this?',qn:'Question',lv:'Level',nx:'Next ➜',ok:['Great job! 🎉','Wonderful! ⭐','Spot on!'],no:'No worries! The answer is: ',lu:'LEVEL UP! 🎉',lu2:'A new place is unlocked!',go:'Let’s go ➜',end:'Game over!',sc:'Score',cr:'Correct',hi:'High score',pa:'Play again',hm:'Home',w:['Keep playing, you will be a star! 💪','Very good! 👏','Amazing! You are a fruit and flower expert! 🌟'],wl:'Hello friend! I am Mou the bee 🐝'}};
+var lang='bn',snd=true,S={},app=document.getElementById('app'),ac=null;
+function t(k){return T[lang][k]}
+function sh(a){return a.map(function(x){return[Math.random(),x]}).sort(function(a,b){return a[0]-b[0]}).map(function(x){return x[1]})}
+function nm(d){return lang=='bn'?d[2]:d[3]}
+function pic(d){return d[1]}
+// ---------- sound ----------
+function tone(f,d,ty,at,v){if(!snd)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),g=ac.createGain();o.type=ty||'sine';o.frequency.value=f;var s=ac.currentTime+(at||0);g.gain.setValueAtTime(v||.15,s);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g);g.connect(ac.destination);o.start(s);o.stop(s+d)}catch(e){}}
+function sOk(){tone(523,.15,'triangle');tone(659,.15,'triangle',.12);tone(784,.25,'triangle',.24);tone(1568,.2,'sine',.4,.08)}
+function sNo(){tone(330,.25,'sine');tone(262,.35,'sine',.2)}
+function sLv(){[523,659,784,1047,1319].forEach(function(f,i){tone(f,.22,'square',i*.12,.08)})}
+// ---------- background ----------
+(function(){var e=['☁️','🦋','🐦','🌳','🌸','🐝','☁️','🦋','🍎','🌼'],h='';e.forEach(function(x,i){h+='<span style="left:'+(i*10+Math.random()*5)+'%;top:'+(Math.random()*85)+'%;animation-delay:-'+i+'s;font-size:'+(24+Math.random()*16)+'px">'+x+'</span>'});document.getElementById('bg').innerHTML=h})();
+function confetti(n){var c=['🎉','⭐','✨','🎊','💛','🌟'];for(var i=0;i<(n||24);i++){var s=document.createElement('span');s.className='cf';s.textContent=c[i%c.length];s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(s);setTimeout(function(x){x.remove()},3500,s)}}
+// ---------- UI ----------
+function save(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function header(){var lvl=Math.floor(S.i/5)+1;return '<div class="top"><span class="pill">⭐ '+S.stars+'</span><span class="pill">'+t('qn')+' '+(S.i+1)+'/'+S.qs.length+'</span><span class="pill">'+t('lv')+' '+lvl+'</span><span style="flex:1"></span><button class="ib" onclick="togSnd()" aria-label="sound">'+(snd?'🔊':'🔇')+'</button><button class="lb" onclick="togLang()">'+(lang=='bn'?'English':'বাংলা')+'</button></div><div class="bar"><i style="width:'+(S.i/S.qs.length*100)+'%"></i></div>'}
+function setBg(){document.body.className='l'+(S.qs?Math.floor(S.i/5)%4:0)}
+function home(){S={};document.body.className='';app.innerHTML='<div class="top"><span style="flex:1"></span><button class="ib" onclick="togSnd()">'+(snd?'🔊':'🔇')+'</button><button class="lb" onclick="togLang()">'+(lang=='bn'?'English':'বাংলা')+'</button></div><div class="card"><div class="big">🐝</div><h1>'+t('t')+'</h1><p class="sub">'+t('s')+'</p><button class="btn o" onclick="start(\'f\')">'+t('f')+'</button><button class="btn p" onclick="start(\'l\')">'+t('l')+'</button><button class="btn b" onclick="start(\'m\')">'+t('m')+'</button><div class="bub" style="text-align:center">'+t('wl')+'</div></div>'}
+function start(m){tone(600,.1);var pool=m=='m'?D:D.filter(function(d){return d[0]==m});S={m:m,pool:pool,qs:sh(pool.filter(function(d){return!d[7]})).concat(sh(pool.filter(function(d){return d[7]}))),i:0,stars:0,ok:0,lock:false};show()}
+function show(){var d=S.qs[S.i];S.lock=false;setBg();var o=sh([d].concat(sh(D.filter(function(x){return x[0]==d[0]&&x!==d})).slice(0,3)));S.cur=d;S.o=o;
+app.innerHTML=header()+'<div class="card"><div class="pic">'+pic(d)+'</div><div class="q">'+t('q')+'</div><div class="opts">'+o.map(function(x,i){return'<button class="opt" onclick="pick('+i+')"><span>'+nm(x)+'</span><small>'+(lang=='bn'?x[3]:x[2])+'</small></button>'}).join('')+'</div><div class="mas"><div class="bee" id="bee">🐝</div><div class="bub" id="bub">'+(lang=='bn'?'ছবি দেখে সঠিক নামটি বেছে নাও!':'Pick the right name!')+'</div></div><div id="nx"></div></div>'}
+function pick(i){if(S.lock)return;S.lock=true;var d=S.cur,x=S.o[i],b=document.querySelectorAll('.opt'),good=x===d,fact=lang=='bn'?d[5]:d[6];
+b.forEach(function(e,j){if(S.o[j]===d)e.classList.add('ok');else if(j!=i||good)e.classList.add('no')});
+var bub=document.getElementById('bub'),bee=document.getElementById('bee');
+if(good){S.stars++;S.ok++;sOk();confetti(14);bee.className='bee dn';bub.innerHTML='<b>'+t('ok')[Math.floor(Math.random()*3)]+' ⭐</b><br>'+fact+'<br><small>'+d[4]+'</small>'}
+else{sNo();bub.innerHTML='<b>'+t('no')+nm(d)+' ('+d[3]+')</b> 😊<br>'+fact+'<br><small>'+d[4]+'</small>'}
+document.getElementById('nx').innerHTML='<button class="btn g" onclick="next()">'+t('nx')+'</button>'}
+function next(){S.i++;if(S.i>=S.qs.length)return fin();if(S.i%5==0){sLv();confetti(40);setBg();app.innerHTML=header()+'<div class="card" style="text-align:center"><div class="big">🎉</div><h1>'+t('lu')+'</h1><p class="sub">'+t('lu2')+'</p><button class="btn o" onclick="show()">'+t('go')+'</button></div>'}else show()}
+function fin(){var sc=S.ok*10,k='hs_'+S.m,hs=Math.max(+load(k)||0,sc);save(k,hs);sLv();confetti(50);var r=S.ok/S.qs.length,w=r<.5?0:r<.8?1:2;S.fin=1;
+app.innerHTML='<div class="card" style="text-align:center"><div class="big">🏆</div><h1>'+t('end')+'</h1><div class="st"><span>⭐ '+S.stars+'</span><span>'+t('cr')+': '+S.ok+'/'+S.qs.length+'</span></div><div class="st"><span>'+t('sc')+': '+sc+'</span><span>'+t('hi')+': '+hs+'</span></div><div class="bub">'+t('w')[w]+'</div><button class="btn o" onclick="start(\''+S.m+'\')">🔁 '+t('pa')+'</button><button class="btn b" onclick="home()">🏠 '+t('hm')+'</button></div>'}
+function togSnd(){snd=!snd;save('snd',snd?1:0);refresh();if(snd)tone(700,.1)}
+function togLang(){lang=lang=='bn'?'en':'bn';save('lang',lang);document.documentElement.lang=lang;refresh()}
+function refresh(){if(!S.qs||S.fin)return S.fin?fin2():home();if(S.lock){var wasLvl=0;/* keep answered state simple: redraw question */S.i=S.i;}show()}
+function fin2(){var m=S.m,o=S.ok,s=S.stars,q=S.qs;fin_render(m,o,s,q)}
+function fin_render(){var sc=S.ok*10,hs=Math.max(+load('hs_'+S.m)||0,sc),r=S.ok/S.qs.length,w=r<.5?0:r<.8?1:2;app.innerHTML='<div class="card" style="text-align:center"><div class="big">🏆</div><h1>'+t('end')+'</h1><div class="st"><span>⭐ '+S.stars+'</span><span>'+t('cr')+': '+S.ok+'/'+S.qs.length+'</span></div><div class="st"><span>'+t('sc')+': '+sc+'</span><span>'+t('hi')+': '+hs+'</span></div><div class="bub">'+t('w')[w]+'</div><button class="btn o" onclick="start(\''+S.m+'\')">🔁 '+t('pa')+'</button><button class="btn b" onclick="home()">🏠 '+t('hm')+'</button></div>'}
+function fin2(){fin_render()}
+var sv=load('lang');if(sv)lang=sv;if(load('snd')==='0')snd=false;document.documentElement.lang=lang;
+home();
+</script></body></html>
